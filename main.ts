@@ -10,6 +10,11 @@
 // corrupted at the final encounter. No generic fantasy parts, no
 // buzzword: a boss that does not kill your character, it kills your
 // progress. Three words, spoken aloud it lands like a title card.
+//
+// Alternatives I rejected while choosing it: "Kernel Panic" (a system
+// crash, but jargon — a boss name should need no glossary) and
+// "The Unsaveable" (a coined word, clever, but it describes a state
+// rather than a threat doing something to you).
 
 import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 
